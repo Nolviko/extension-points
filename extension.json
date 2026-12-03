@@ -1,0 +1,28 @@
+{
+  "id": "nolviko/points",
+  "name": "Points and ranking",
+  "version": "1.0.0",
+  "api": 1,
+  "engine": "^1.5",
+  "php": "~8.2.35 || ~8.3.36 || ~8.4.27 || ~8.5.12",
+  "license": "Apache-2.0",
+  "providers": [
+    "src/Provider.php"
+  ],
+  "permissions": [
+    "nolviko.points.manage",
+    "nolviko.points.view"
+  ],
+  "routes": [
+    "nolviko.points.admin",
+    "nolviko.points.ranking"
+  ],
+  "translations": [
+    "en",
+    "tr"
+  ],
+  "repository": "Nolviko/extension-points",
+  "ui_slots": [
+    "user.profile.after"
+  ]
+}
